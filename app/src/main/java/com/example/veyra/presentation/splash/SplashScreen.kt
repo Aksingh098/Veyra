@@ -22,12 +22,16 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import androidx.navigation.NavHostController
 import com.example.veyra.R
+import com.example.veyra.navigation.MyNavRoutes
 import kotlinx.coroutines.delay
 
-@Preview(showSystemUi = true, showBackground = true)
+
 @Composable
-fun SplashScreen(modifier: Modifier = Modifier) {
+fun SplashScreen(
+    navController: NavHostController
+) {
     var startAnimation by remember { mutableStateOf(false) }
 
     val alphaAnim = animateFloatAsState(
@@ -39,6 +43,7 @@ fun SplashScreen(modifier: Modifier = Modifier) {
     LaunchedEffect(true) {
         startAnimation  = true
         delay(2500)
+        navController.navigate(MyNavRoutes.OnBoardingScreen)
     }
     Box(
         modifier = Modifier
@@ -67,9 +72,3 @@ fun SplashScreen(modifier: Modifier = Modifier) {
 }
 
 
-@Composable
-fun OnBoardContent() {
-
-
-
-}
