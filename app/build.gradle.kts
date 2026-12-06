@@ -4,6 +4,7 @@ plugins {
     id("com.google.devtools.ksp")
     alias(libs.plugins.kotlin.serialization)
     alias(libs.plugins.google.gms.google.services)
+    id("com.google.dagger.hilt.android")
 }
 
 android {
@@ -73,4 +74,11 @@ dependencies {
 
 
     implementation(libs.kotlinx.serialization.json)
+
+    //Hilt
+    implementation("com.google.dagger:hilt-android:2.60.1")
+    ksp("com.google.dagger:hilt-android-compiler:2.60.1")
+
+    //Hilt viewModel
+    implementation("androidx.hilt:hilt-navigation-compose:1.4.0")
 }

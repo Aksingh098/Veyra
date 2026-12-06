@@ -1,7 +1,5 @@
 package com.example.veyra.util
 
-import android.os.Message
-
 sealed class Result <out T>{
 
     data object Idle: Result<Nothing>()
