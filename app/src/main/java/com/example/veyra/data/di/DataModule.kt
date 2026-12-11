@@ -1,7 +1,7 @@
 package com.example.veyra.data.di
 
-import com.example.veyra.data.AuthRepositoryImpl
-import com.example.veyra.domain.AuthRepository
+import com.example.veyra.data.repository.AuthRepositoryImpl
+import com.example.veyra.domain.repository.AuthRepository
 import com.google.firebase.auth.FirebaseAuth
 import dagger.Module
 import dagger.Provides

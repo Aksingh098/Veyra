@@ -1,4 +1,4 @@
-package com.example.veyra.domain
+package com.example.veyra.domain.repository
 
 import com.example.veyra.util.Result
 import com.google.android.gms.auth.api.signin.GoogleSignInAccount

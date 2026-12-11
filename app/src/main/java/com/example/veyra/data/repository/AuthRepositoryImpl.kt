@@ -1,6 +1,6 @@
-package com.example.veyra.data
+package com.example.veyra.data.repository
 
-import com.example.veyra.domain.AuthRepository
+import com.example.veyra.domain.repository.AuthRepository
 import com.example.veyra.util.Result
 import com.google.android.gms.auth.api.signin.GoogleSignInAccount
 import com.google.firebase.auth.FirebaseAuth
